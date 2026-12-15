@@ -2,6 +2,8 @@
 
 A practical record of a mixed microphone and video-audio feed, plus alternatives. This is a workaround, not an official Skydive feature or a standalone app.
 
+For day-to-day use, see the [conversation guide](docs/conversation-guide.md). It covers isolating Skydive’s replies, testing overlapping speech with ducking off and on, and recovering a missing mic. The original test below established that both sources reached Skydive. Listening during spoken replies remains unverified.
+
 ## Why
 
 OpenAI documents microphone permission and listening in Skydive. Its published description discusses voice audio; we found no system-audio switch in the documentation or visible settings. That is not proof one cannot exist in another version.
